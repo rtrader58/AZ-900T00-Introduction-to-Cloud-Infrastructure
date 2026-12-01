@@ -1,6 +1,7 @@
 # Learning path 01: Cloud concepts
 
 Cloud computing - https://azure.microsoft.com/en-us/overview/what-is-cloud-computing <br>
+Cloud deployment models - https://learn.microsoft.com/training/modules/describe-cloud-compute/5-define-cloud-models <br>
 There is a term reference guide available at https://azure.microsoft.com/en-us/overview/cloud-computing-dictionary/ <br>
 What are public, private, and hybrid clouds? - https://azure.microsoft.com/en-us/overview/what-are-private-public-hybrid-clouds/ <br>
 For more information on IaaS, visit https://azure.microsoft.com/en-us/overview/what-is-iaas/ <br>
