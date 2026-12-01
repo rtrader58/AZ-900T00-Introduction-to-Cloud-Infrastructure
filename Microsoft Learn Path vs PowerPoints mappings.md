@@ -1,6 +1,6 @@
 # Microsoft Learn Path vs PowerPoints mappings
 
-## Microsoft Azure Fundamentals Collections - https://learn.microsoft.com/en-us/training/courses/az-900t00?WT.mc_id=ilt_partner_webpage_wwl&ocid=506615#study-guide
+## Microsoft Azure Fundamentals Collections - https://learn.microsoft.com/en-us/training/courses/az-900t00
 
 ## Learning Path 1:  Describe cloud concepts  - https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/
 
